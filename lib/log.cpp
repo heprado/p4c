@@ -22,6 +22,7 @@ limitations under the License.
 #define NOGC_ARGS
 #endif /* HAVE_LIBGC */
 
+#include <cstdint>
 #include <cstring>
 #include <fstream>  // IWYU pragma: keep
 #include <iomanip>
